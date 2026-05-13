@@ -1,0 +1,48 @@
+# Python
+backend/__pycache__/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# 虚拟环境
+venv/
+env/
+ENV/
+.venv/
+
+# 环境变量（包含敏感信息）
+.env
+backend/.env
+
+# 数据库文件（包含用户数据）
+data/db/
+*.db
+*.sqlite
+*.sqlite3
+
+# 日志文件
+logs/
+*.log
+
+# RAG 向量数据（大文件，可重新生成）
+backend/rag_data/*.pkl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# Docker
+.docker/
+
+# 备份文件
+*.bak

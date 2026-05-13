@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head><title>JS Test</title></head>
+<body>
+<h1>JS 测试</h1>
+<div id="result"></div>
+<button onclick="testSwitchTab()">测试 switchTab</button>
+<script src="js/auth.js?v=2"></script>
+<script src="js/document-generator.js?v=2"></script>
+<script src="js/case-library.js?v=2"></script>
+<script src="js/knowledge-graph.js?v=2"></script>
+<script>
+function testSwitchTab() {
+    const r = document.getElementById('result');
+    let msg = '';
+    msg += 'auth defined: ' + (typeof auth !== 'undefined') + '<br>';
+    msg += 'docGen defined: ' + (typeof docGen !== 'undefined') + '<br>';
+    msg += 'caseLibrary defined: ' + (typeof caseLibrary !== 'undefined') + '<br>';
+    msg += 'KnowledgeGraphVisualizer defined: ' + (typeof KnowledgeGraphVisualizer !== 'undefined') + '<br>';
+    msg += 'switchTab defined: ' + (typeof switchTab !== 'undefined') + '<br>';
+    r.innerHTML = msg;
+    console.log(msg.replace(/<br>/g, '\n'));
+}
+</script>
+</body>
+</html>
